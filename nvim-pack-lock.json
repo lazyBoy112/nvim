@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "nvim-lspconfig": {
+      "rev": "336b388c272555d2ae94627a50df4c2f89a5e257",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    }
+  }
+}
